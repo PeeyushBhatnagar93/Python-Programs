@@ -1,0 +1,13 @@
+print("      Eklavya Classes    ")
+a= int(input("Enter physics marks"))
+b=int(input("Enter maths marks"))
+c=int(input("Enter english marks"))
+d=int(input("Enter hindi marks"))
+e=int(input("Enter SSt marks"))
+sum= a+b+c+d+e
+print("Physics-",a)
+print("maths-",b)
+print("english-",c)
+print("hindi-",d)
+print("SSt-",e)
+print("(",sum,")")
