@@ -1,0 +1,17 @@
+print("============ SHOPPING BILL============\n")
+a=input("Enter Customer's Name :   \n")
+b=input("Product's Name :  \n")
+c=float(input("Product's Price : \n"))
+d=int(input("Enter Quantity : \n"))
+e=float(input("Enter Discount : \n"))
+f=c*d
+g=f-e
+print("==========FINAL BILL============\n")
+print("Customer Name :",a,"\n")
+print("Product Name :",b,"\n")
+print("Product Price :",c,"\n")
+print("Quantity :",d,"\n")
+print("Total Amount :Rs ",f,"\n")
+print("Discount : Rs ",e,"\n")
+print("Final Amount : Rs ",g,"\n")
+print("Thank You !")
