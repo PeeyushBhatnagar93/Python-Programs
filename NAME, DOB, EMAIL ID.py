@@ -1,0 +1,6 @@
+a=input("enter your name: ")
+b=input("enter your date of birth: ")
+c=input("enter your e-mail id: ")
+print("name:       ,dob:           ,email id:")
+print(a,"         :",b,"        ",c)
+# print(b)

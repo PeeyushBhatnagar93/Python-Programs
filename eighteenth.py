@@ -1,0 +1,9 @@
+n1=5
+number=-11.6
+name="Programiz"
+print(6)
+print(n1)
+n1=90
+print(n1)
+print(number)
+print(name)
