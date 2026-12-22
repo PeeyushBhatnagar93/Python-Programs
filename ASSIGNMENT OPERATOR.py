@@ -1,0 +1,11 @@
+a=10
+b=5
+c=20
+d=12
+a+=b
+c-=b
+b*=c
+print(a)
+print(d)
+print(b)
+print(b)
