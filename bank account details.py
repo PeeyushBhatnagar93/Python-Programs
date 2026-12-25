@@ -1,0 +1,12 @@
+print("===========Bank Account Detaisl=============\n")
+a=input("enter bank name : \n")
+b=input("Enter a/c holder name : \n ")
+c=input("Enter a/c No. : \n")
+d=input("Enter branch : \n")
+e=input("Enter IFSC code : \n")
+print("Bank name : ",a,"\n")
+print("A/c holder name : ",b,"\n")
+print("A/c no. : ",c,"\n")
+print("Branch : ",d,"\n")
+print("IFSC code : ",e,"\n")
+
